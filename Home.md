@@ -2,7 +2,7 @@
 
 * [Supported Platforms](./Supported-Platforms)
 * [Getting Started](./Quick-Start-Guide)
-* [Binwalk Command Line Usage](./Usage)
+* [HexWalk Usage](./Usage)
 
 ### Customization
 
