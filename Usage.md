@@ -1,0 +1,94 @@
+### Main window
+
+HexWalk main dialog is simple and intuitive.
+
+In the toolbar several actions are available like:
+- Open file
+- Save file
+- Undo/Redo
+- Advanced find
+- Entropy analysis
+- Binwalk analysis
+- Go to Address
+
+![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui0.png)
+
+To start analyzing a binary file just drag and drop it into the main window, the file contents will show up with address, hex view and ascii view:
+
+![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui1.png)
+
+In the bottom part of the view theres an info box that will show the Hex, Dec, Oct and Bin value of the currently selected byte.
+
+In the status bar the current address, file size and current Mode are shown.
+
+
+
+The Go To Address feature make it very easy to jump to specific address in big files (or you can simply slide on the right)
+
+
+
+### Editing
+
+It is possible to edit the binary content by simply modifying the byte value, the modified values will be shown in red:
+
+![Editing](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui7.png)
+
+To revert any editing done just press Ctrl+Z or the icon Undo in the toolbar
+
+### Find and Replace
+
+A simple find and replace interface is useful in editing the binary file:
+
+![Find and Replace](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui12.png)
+
+
+### Advanced Find
+
+This feature is very useful in forensics or whenever you have to do a pattern search on even huge files.
+In the example below I have searched for the word "openwrt" in case insensitive mode.
+The output is shown in a table. It is regex compliant, so complex pattern matching can be done.
+It supports UTF8/UTF16/HEX searches.
+The table columns show the address, the content in ASCII mode and the content in HEX mode. 
+In the table are also shown some bytes before and some bytes after the target string, so to help finding the right occurrency.
+A useful feature is that by clicking on a single row HexWalk goes to the relevant address.
+
+![Advanced Find](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui8.png)
+
+### Entropy Analysis
+
+Entropy analysis is a very useful feature in binary analysis because it helps the reverser to find parts of binary 
+file that are compressed/enctrypted. These parts in fact appear with a high value of entropy (next to 1.0).
+Unencrypted/Uncompressed zones, like plain text have somewhat less entropy (approx 0.5-0.8).
+Empty zones, like zero padding or ff padding have zero entropy.
+A useful feature is that by clicking on the entropy graph the main windows goes to the relevant address
+
+![Entropy Analysis](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui9.png)
+
+### Binwalk Analysis
+
+The integration with binwalk allows to parse the file looking for firmware signatures.
+In the picture below openwrt binary is analysed with binwalk and the output is shown in the table.
+Also here is possible to select a row and go to the specified address.
+Moreover, by clicking on "Extract All" button binwalk extracts the contents of the binary file in a separated folder.
+This feature is experimental on Windows because binwalk support there is only partial.
+
+![Binwalk Analysis](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui6.png)
+
+### Utility tools
+
+Additional tools are available during the analysis by clicking in the Tools menu,
+there is a number converter which converts Decimal/Hexadecimal/Binary numbers
+
+![Converter](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui10.png)
+
+and a Hash calculator that calculates the hash of the file in MD5, SHA1, SHA256
+
+![Hash Calculator](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui11.png)
+
+
+
+
+
+
+
+
