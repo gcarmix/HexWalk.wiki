@@ -9,6 +9,7 @@ In the toolbar several actions are available like:
 - Advanced find
 - Entropy analysis
 - Binwalk analysis
+- Diff analysis
 - Go to Address
 
 ![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui0.png)
@@ -73,6 +74,12 @@ Moreover, by clicking on "Extract All" button binwalk extracts the contents of t
 This feature is experimental on Windows because binwalk support there is only partial.
 
 ![Binwalk Analysis](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui6.png)
+
+###  Diff Analysis
+
+HexWalk can also compare two files byte to byte and search for differences like shown in picture
+
+![Diff Analysis](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui13.png)
 
 ### Utility tools
 
