@@ -11,6 +11,7 @@ In the toolbar several actions are available like:
 - Binwalk analysis
 - Diff analysis
 - Go to Address
+- Bytes Pattern
 
 ![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui0.png)
 
@@ -74,6 +75,40 @@ Moreover, by clicking on "Extract All" button binwalk extracts the contents of t
 This feature is experimental on Windows because binwalk support there is only partial.
 
 ![Binwalk Analysis](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui6.png)
+
+### Byte Patterns
+In order to enhance your file analysis Hexwalk allows you to group bytes and tag them like shown in the example in the figure.
+Byte patterns are very useful when parsing binary files that have a known header like the example shown below with a WAV file. 
+![Byte Patterns](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui15.png)
+Defining a new pattern is very easy, every pattern must have a:
+
+- Name (should be unique, start with a letter and containing only letters and numbers, no spaces or hyphens allowed)
+- Color (colors must be defined in #AABBCC format)
+- Offset (the offset can be a decimal number, hexadecimal, or a math operation containing the name as a variable)
+- Size (the size can be a decimal number, hexadecimal, or a math operation containing the name as a variable)
+- Type (type can be Big Endian,Little Endian, Hex string or a String)
+- Value (the content of the byte sequence)
+
+
+![Byte Patterns Detail](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui16.png)
+
+It is also possible to load and save a byte pattern sequence using the YAML format like shown below:
+```
+- name: MAGIC
+  offset: 0
+  size: 4
+  color: #880000
+  type: string
+- name: FILE_SIZE
+  offset: 4
+  size: 4
+  color: #008800
+  type: leint
+```
+
+Follow the samples pattern provided with the release to better understand the pattern process
+
+
 
 ###  Diff Analysis
 
