@@ -12,7 +12,7 @@ In the toolbar several actions are available like:
 - Diff analysis
 - Go to Address
 
-![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui0.png)
+![Main Window](https://github.com/gcarmix/HexWalk/blob/main/screenshots/hexwalk_gui3.png)
 
 To start analyzing a binary file just drag and drop it into the main window, the file contents will show up with address, hex view and ascii view:
 
